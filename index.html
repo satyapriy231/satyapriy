@@ -1,0 +1,124 @@
+﻿```html
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Student Notes Portal</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f6f9;
+}
+
+header{
+background:#2c3e50;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+.container{
+width:90%;
+margin:auto;
+margin-top:20px;
+}
+
+.subjects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-bottom:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+cursor:pointer;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.viewer{
+margin-top:20px;
+}
+
+iframe{
+width:100%;
+height:600px;
+border:none;
+}
+
+footer{
+text-align:center;
+margin-top:30px;
+padding:15px;
+background:#2c3e50;
+color:white;
+}
+
+</style>
+
+<script>
+
+function loadPDF(link){
+
+document.getElementById("pdfviewer").src = link;
+
+}
+
+document.addEventListener("contextmenu", function(e){
+e.preventDefault();
+});
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Student Notes Portal</h1>
+<p>Select Subject to Open Notes</p>
+</header>
+
+<div class="container">
+
+<div class="subjects">
+
+<div class="card" onclick="loadPDF('https://drive.google.com/file/d/1EcAJDAVFq2icXjn_d1AKy5eb40hHLL8X/view?usp=drive_link')">
+Mathematics Notes
+</div>
+
+<div class="card" onclick="loadPDF('GOOGLE_DRIVE_LINK2')">
+Physics Notes
+</div>
+
+<div class="card" onclick="loadPDF('GOOGLE_DRIVE_LINK3')">
+Chemistry Notes
+</div>
+
+</div>
+
+<div class="viewer">
+
+<iframe id="pdfviewer"></iframe>
+
+</div>
+
+</div>
+
+<footer>
+For Study Purpose Only
+</footer>
+
+</body>
+</html>
+```
